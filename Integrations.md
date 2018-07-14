@@ -7,3 +7,5 @@ Channels that are exclusive to slack will continue function in slack, but be onl
 Other channels wont integrate to slack at all, because we would exhaust the message limit quickly.
 
 Integration with all other platforms will be read-write whenever possible.
+
+Contact [admins](https://wiki.gridcoin.us/Volunteers,_Roles_%26_Privileges) of respective apps.
