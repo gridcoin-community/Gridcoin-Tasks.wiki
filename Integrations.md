@@ -5,3 +5,5 @@ The slack has message limit and we figured out that premium plan is too expensiv
 
 Channels that are exclusive to slack will continue function in slack, but be only integrated in read only (or one-way) manner.
 Other channels wont integrate to slack at all, because we would exhaust the message limit quickly.
+
+Integration with all other platforms will be read-write whenever possible.
